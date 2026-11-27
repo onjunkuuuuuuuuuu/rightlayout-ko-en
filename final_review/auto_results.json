@@ -1,0 +1,1042 @@
+{
+  "prior20": {
+    "stats": {
+      "before": {
+        "exact": 16,
+        "false_changes": 2,
+        "missed_or_wrong": 2
+      },
+      "after": {
+        "exact": 18,
+        "false_changes": 0,
+        "missed_or_wrong": 2
+      }
+    },
+    "rows": [
+      {
+        "input": "예문에서 so 뒤에 형용사가 오는 이유가 뭐야?",
+        "gold": "예문에서 so 뒤에 형용사가 오는 이유가 뭐야?",
+        "before": {
+          "exact": false,
+          "output": "예문에서 내 뒤에 형용사가 오는 이유가 뭐야?",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "예문에서 so 뒤에 형용사가 오는 이유가 뭐야?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "우산 두 개 중에 파란 게 so 거야.",
+        "gold": "우산 두 개 중에 파란 게 내 거야.",
+        "before": {
+          "exact": true,
+          "output": "우산 두 개 중에 파란 게 내 거야.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "우산 두 개 중에 파란 게 내 거야.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "메일 양식의 to 칸에는 조교님 주소를 넣으면 돼.",
+        "gold": "메일 양식의 to 칸에는 조교님 주소를 넣으면 돼.",
+        "before": {
+          "exact": false,
+          "output": "메일 양식의 새 칸에는 조교님 주소를 넣으면 돼.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "메일 양식의 to 칸에는 조교님 주소를 넣으면 돼.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "운동화가 다 닳아서 to 운동화를 샀어.",
+        "gold": "운동화가 다 닳아서 새 운동화를 샀어.",
+        "before": {
+          "exact": true,
+          "output": "운동화가 다 닳아서 새 운동화를 샀어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "운동화가 다 닳아서 새 운동화를 샀어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+        "gold": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+        "before": {
+          "exact": true,
+          "output": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "생일 케이크에 초 gks 개만 꽂아 줘.",
+        "gold": "생일 케이크에 초 한 개만 꽂아 줘.",
+        "before": {
+          "exact": true,
+          "output": "생일 케이크에 초 한 개만 꽂아 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "생일 케이크에 초 한 개만 꽂아 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "README에는 설치 방법만 적어 뒀어.",
+        "gold": "README에는 설치 방법만 적어 뒀어.",
+        "before": {
+          "exact": true,
+          "output": "README에는 설치 방법만 적어 뒀어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "README에는 설치 방법만 적어 뒀어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "이번 주말엔 brunch라도 같이 먹자.",
+        "gold": "이번 주말엔 brunch라도 같이 먹자.",
+        "before": {
+          "exact": true,
+          "output": "이번 주말엔 brunch라도 같이 먹자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "이번 주말엔 brunch라도 같이 먹자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "발표 자료에서 vy를 두 번째 장으로 옮겨 줘.",
+        "gold": "발표 자료에서 표를 두 번째 장으로 옮겨 줘.",
+        "before": {
+          "exact": false,
+          "output": "발표 자료에서 vy를 두 번째 장으로 옮겨 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        },
+        "after": {
+          "exact": false,
+          "output": "발표 자료에서 vy를 두 번째 장으로 옮겨 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        }
+      },
+      {
+        "input": "냉장고에 있는 dndb를 먼저 마셔.",
+        "gold": "냉장고에 있는 우유를 먼저 마셔.",
+        "before": {
+          "exact": true,
+          "output": "냉장고에 있는 우유를 먼저 마셔.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "냉장고에 있는 우유를 먼저 마셔.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "GitHub에 올리기 전에 설명을 tnwjd해 줘.",
+        "gold": "GitHub에 올리기 전에 설명을 수정해 줘.",
+        "before": {
+          "exact": true,
+          "output": "GitHub에 올리기 전에 설명을 수정해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "GitHub에 올리기 전에 설명을 수정해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "Zoom으로 만날 거면 tlrks을 먼저 정하자.",
+        "gold": "Zoom으로 만날 거면 시간을 먼저 정하자.",
+        "before": {
+          "exact": true,
+          "output": "Zoom으로 만날 거면 시간을 먼저 정하자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "Zoom으로 만날 거면 시간을 먼저 정하자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "ghldml 끝나면 회의록을 rhddb해 줘.",
+        "gold": "회의 끝나면 회의록을 공유해 줘.",
+        "before": {
+          "exact": true,
+          "output": "회의 끝나면 회의록을 공유해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "회의 끝나면 회의록을 공유해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "오늘 wjsur 먹고 tkscor 갈래?",
+        "gold": "오늘 저녁 먹고 산책 갈래?",
+        "before": {
+          "exact": true,
+          "output": "오늘 저녁 먹고 산책 갈래?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "오늘 저녁 먹고 산책 갈래?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "config.json 열어서 값을 qusrud해 줘.",
+        "gold": "config.json 열어서 값을 변경해 줘.",
+        "before": {
+          "exact": true,
+          "output": "config.json 열어서 값을 변경해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "config.json 열어서 값을 변경해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "example.com에서 예약한 뒤에 answk 보내 줘.",
+        "gold": "example.com에서 예약한 뒤에 문자 보내 줘.",
+        "before": {
+          "exact": true,
+          "output": "example.com에서 예약한 뒤에 문자 보내 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "example.com에서 예약한 뒤에 문자 보내 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "시연 영상 편집한 거 보니까 완전 eoqkr인데?",
+        "gold": "시연 영상 편집한 거 보니까 완전 대박인데?",
+        "before": {
+          "exact": true,
+          "output": "시연 영상 편집한 거 보니까 완전 대박인데?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "시연 영상 편집한 거 보니까 완전 대박인데?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "아까 그 장면은 진짜 fprpsem였어.",
+        "gold": "아까 그 장면은 진짜 레전드였어.",
+        "before": {
+          "exact": false,
+          "output": "아까 그 장면은 진짜 레겐드였어.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        },
+        "after": {
+          "exact": false,
+          "output": "아까 그 장면은 진짜 레겐드였어.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        }
+      },
+      {
+        "input": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+        "gold": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+        "before": {
+          "exact": true,
+          "output": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+        "gold": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+        "before": {
+          "exact": true,
+          "output": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      }
+    ]
+  },
+  "prior24": {
+    "stats": {
+      "before": {
+        "exact": 22,
+        "false_changes": 0,
+        "missed_or_wrong": 2
+      },
+      "after": {
+        "exact": 22,
+        "false_changes": 0,
+        "missed_or_wrong": 2
+      }
+    },
+    "rows": [
+      {
+        "input": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+        "gold": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+        "before": {
+          "exact": true,
+          "output": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "영수증을 잃어버려서 to 영수증을 발급받았어.",
+        "gold": "영수증을 잃어버려서 새 영수증을 발급받았어.",
+        "before": {
+          "exact": true,
+          "output": "영수증을 잃어버려서 새 영수증을 발급받았어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "영수증을 잃어버려서 새 영수증을 발급받았어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "so chic라는 문구가 티셔츠에 박혀 있어.",
+        "gold": "so chic라는 문구가 티셔츠에 박혀 있어.",
+        "before": {
+          "exact": true,
+          "output": "so chic라는 문구가 티셔츠에 박혀 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "so chic라는 문구가 티셔츠에 박혀 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "창가에 둔 건 so 안경집이야.",
+        "gold": "창가에 둔 건 내 안경집이야.",
+        "before": {
+          "exact": true,
+          "output": "창가에 둔 건 내 안경집이야.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "창가에 둔 건 내 안경집이야.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "go 모듈 경로에 대문자가 들어가도 돼?",
+        "gold": "go 모듈 경로에 대문자가 들어가도 돼?",
+        "before": {
+          "exact": true,
+          "output": "go 모듈 경로에 대문자가 들어가도 돼?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "go 모듈 경로에 대문자가 들어가도 돼?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "약속 장소 예약 좀 go 주겠어?",
+        "gold": "약속 장소 예약 좀 해 주겠어?",
+        "before": {
+          "exact": true,
+          "output": "약속 장소 예약 좀 해 주겠어?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "약속 장소 예약 좀 해 주겠어?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "구독 화면에서 pro까지 골라야 해?",
+        "gold": "구독 화면에서 pro까지 골라야 해?",
+        "before": {
+          "exact": true,
+          "output": "구독 화면에서 pro까지 골라야 해?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "구독 화면에서 pro까지 골라야 해?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "공지에서 날짜 옆 vy가 깨져 보여.",
+        "gold": "공지에서 날짜 옆 표가 깨져 보여.",
+        "before": {
+          "exact": false,
+          "output": "공지에서 날짜 옆 vy가 깨져 보여.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        },
+        "after": {
+          "exact": false,
+          "output": "공지에서 날짜 옆 vy가 깨져 보여.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        }
+      },
+      {
+        "input": "통계 과제는 R로 풀고 PDF로 보내자.",
+        "gold": "통계 과제는 R로 풀고 PDF로 보내자.",
+        "before": {
+          "exact": true,
+          "output": "통계 과제는 R로 풀고 PDF로 보내자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "통계 과제는 R로 풀고 PDF로 보내자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "검은 화면에 no signal이라고 떠.",
+        "gold": "검은 화면에 no signal이라고 떠.",
+        "before": {
+          "exact": true,
+          "output": "검은 화면에 no signal이라고 떠.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "검은 화면에 no signal이라고 떠.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "강의실 번호하고 qjsgh 두 개 다 적어 놨어.",
+        "gold": "강의실 번호하고 번호 두 개 다 적어 놨어.",
+        "before": {
+          "exact": true,
+          "output": "강의실 번호하고 번호 두 개 다 적어 놨어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "강의실 번호하고 번호 두 개 다 적어 놨어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "아까 말한 gks 팀만 결승에 올라갔대.",
+        "gold": "아까 말한 한 팀만 결승에 올라갔대.",
+        "before": {
+          "exact": true,
+          "output": "아까 말한 한 팀만 결승에 올라갔대.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "아까 말한 한 팀만 결승에 올라갔대.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "신발 끈 색상은 off white가 좋아.",
+        "gold": "신발 끈 색상은 off white가 좋아.",
+        "before": {
+          "exact": true,
+          "output": "신발 끈 색상은 off white가 좋아.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "신발 끈 색상은 off white가 좋아.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "노트에 오늘 qodns 부분을 다시 정리했어.",
+        "gold": "노트에 오늘 배운 부분을 다시 정리했어.",
+        "before": {
+          "exact": true,
+          "output": "노트에 오늘 배운 부분을 다시 정리했어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "노트에 오늘 배운 부분을 다시 정리했어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "오늘은 slow 버전으로 들어 보자.",
+        "gold": "오늘은 slow 버전으로 들어 보자.",
+        "before": {
+          "exact": true,
+          "output": "오늘은 slow 버전으로 들어 보자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "오늘은 slow 버전으로 들어 보자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "그쪽 문에 dksso 표지판이 있대.",
+        "gold": "그쪽 문에 안내 표지판이 있대.",
+        "before": {
+          "exact": true,
+          "output": "그쪽 문에 안내 표지판이 있대.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "그쪽 문에 안내 표지판이 있대.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "env.json 옆의 이름만 qkRnj 줘.",
+        "gold": "env.json 옆의 이름만 바꿔 줘.",
+        "before": {
+          "exact": true,
+          "output": "env.json 옆의 이름만 바꿔 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "env.json 옆의 이름만 바꿔 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "서류는 scan해서 조교님께 보냈어.",
+        "gold": "서류는 scan해서 조교님께 보냈어.",
+        "before": {
+          "exact": true,
+          "output": "서류는 scan해서 조교님께 보냈어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "서류는 scan해서 조교님께 보냈어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "복도 끝 작은 ans을 열어 보면 돼.",
+        "gold": "복도 끝 작은 문을 열어 보면 돼.",
+        "before": {
+          "exact": true,
+          "output": "복도 끝 작은 문을 열어 보면 돼.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "복도 끝 작은 문을 열어 보면 돼.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "이건 do it yourself 키트래.",
+        "gold": "이건 do it yourself 키트래.",
+        "before": {
+          "exact": true,
+          "output": "이건 do it yourself 키트래.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "이건 do it yourself 키트래.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "카드 뒷면 so 서명을 확인해 줘.",
+        "gold": "카드 뒷면 내 서명을 확인해 줘.",
+        "before": {
+          "exact": false,
+          "output": "카드 뒷면 so 서명을 확인해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        },
+        "after": {
+          "exact": false,
+          "output": "카드 뒷면 so 서명을 확인해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 1
+        }
+      },
+      {
+        "input": "to go라고 쓰인 컵에 담아 줬어.",
+        "gold": "to go라고 쓰인 컵에 담아 줬어.",
+        "before": {
+          "exact": true,
+          "output": "to go라고 쓰인 컵에 담아 줬어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "to go라고 쓰인 컵에 담아 줬어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "여기 to 잉크로 채운 펜이 있어.",
+        "gold": "여기 새 잉크로 채운 펜이 있어.",
+        "before": {
+          "exact": true,
+          "output": "여기 새 잉크로 채운 펜이 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "여기 새 잉크로 채운 펜이 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+        "gold": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+        "before": {
+          "exact": true,
+          "output": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      }
+    ]
+  },
+  "new18": {
+    "stats": {
+      "before": {
+        "exact": 12,
+        "false_changes": 6,
+        "missed_or_wrong": 0
+      },
+      "after": {
+        "exact": 18,
+        "false_changes": 0,
+        "missed_or_wrong": 0
+      }
+    },
+    "rows": [
+      {
+        "input": "영어 과외에서 so 다음에 부사가 붙어도 되는지 물었다.",
+        "gold": "영어 과외에서 so 다음에 부사가 붙어도 되는지 물었다.",
+        "before": {
+          "exact": true,
+          "output": "영어 과외에서 so 다음에 부사가 붙어도 되는지 물었다.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "영어 과외에서 so 다음에 부사가 붙어도 되는지 물었다.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "편지에 넣을 so 사진을 찾고 있어.",
+        "gold": "편지에 넣을 내 사진을 찾고 있어.",
+        "before": {
+          "exact": true,
+          "output": "편지에 넣을 내 사진을 찾고 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "편지에 넣을 내 사진을 찾고 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "이메일의 to 필드에 팀 주소를 넣었어.",
+        "gold": "이메일의 to 필드에 팀 주소를 넣었어.",
+        "before": {
+          "exact": false,
+          "output": "이메일의 새 필드에 팀 주소를 넣었어.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "이메일의 to 필드에 팀 주소를 넣었어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "어항에 to 장식을 달았어.",
+        "gold": "어항에 새 장식을 달았어.",
+        "before": {
+          "exact": true,
+          "output": "어항에 새 장식을 달았어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "어항에 새 장식을 달았어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "예시 문장의 an 뒤에 명사가 오는 이유를 설명해 줘.",
+        "gold": "예시 문장의 an 뒤에 명사가 오는 이유를 설명해 줘.",
+        "before": {
+          "exact": true,
+          "output": "예시 문장의 an 뒤에 명사가 오는 이유를 설명해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "예시 문장의 an 뒤에 명사가 오는 이유를 설명해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "마트에서 an 한 통하고 당근을 사 왔어.",
+        "gold": "마트에서 무 한 통하고 당근을 사 왔어.",
+        "before": {
+          "exact": true,
+          "output": "마트에서 무 한 통하고 당근을 사 왔어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "마트에서 무 한 통하고 당근을 사 왔어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "새 데이터는 dkssud.csv로 넘겨 줘.",
+        "gold": "새 데이터는 dkssud.csv로 넘겨 줘.",
+        "before": {
+          "exact": false,
+          "output": "새 데이터는 안녕.csv로 넘겨 줘.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "새 데이터는 dkssud.csv로 넘겨 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "여기 dkssud 한번 써 봐.",
+        "gold": "여기 안녕 한번 써 봐.",
+        "before": {
+          "exact": true,
+          "output": "여기 안녕 한번 써 봐.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "여기 안녕 한번 써 봐.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "이제 rhkwp_tmp를 복사해 줘.",
+        "gold": "이제 rhkwp_tmp를 복사해 줘.",
+        "before": {
+          "exact": false,
+          "output": "이제 과제_tmp를 복사해 줘.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "이제 rhkwp_tmp를 복사해 줘.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "지난주 rhkwp 내용을 확인하자.",
+        "gold": "지난주 과제 내용을 확인하자.",
+        "before": {
+          "exact": true,
+          "output": "지난주 과제 내용을 확인하자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "지난주 과제 내용을 확인하자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "answk.pdf에는 주소가 적혀 있어.",
+        "gold": "answk.pdf에는 주소가 적혀 있어.",
+        "before": {
+          "exact": false,
+          "output": "문자.pdf에는 주소가 적혀 있어.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "answk.pdf에는 주소가 적혀 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "잊기 전에 answk 보내 줄게.",
+        "gold": "잊기 전에 문자 보내 줄게.",
+        "before": {
+          "exact": true,
+          "output": "잊기 전에 문자 보내 줄게.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "잊기 전에 문자 보내 줄게.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "오늘 ghldml.json을 열어서 ghldml 시간을 확인해.",
+        "gold": "오늘 ghldml.json을 열어서 회의 시간을 확인해.",
+        "before": {
+          "exact": false,
+          "output": "오늘 회의.json을 열어서 회의 시간을 확인해.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "오늘 ghldml.json을 열어서 회의 시간을 확인해.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "결과는 tnwjd_log에 남기고 날짜만 tnwjd해.",
+        "gold": "결과는 tnwjd_log에 남기고 날짜만 수정해.",
+        "before": {
+          "exact": false,
+          "output": "결과는 수정_log에 남기고 날짜만 수정해.",
+          "false_changes": 1,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "결과는 tnwjd_log에 남기고 날짜만 수정해.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "우리 동아리에 to 부원이 왔어.",
+        "gold": "우리 동아리에 새 부원이 왔어.",
+        "before": {
+          "exact": true,
+          "output": "우리 동아리에 새 부원이 왔어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "우리 동아리에 새 부원이 왔어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "발표 자료에는 so 소개도 있어.",
+        "gold": "발표 자료에는 내 소개도 있어.",
+        "before": {
+          "exact": true,
+          "output": "발표 자료에는 내 소개도 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "발표 자료에는 내 소개도 있어.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "버그 목록의 줄 번호와 issue 번호가 다르네.",
+        "gold": "버그 목록의 줄 번호와 issue 번호가 다르네.",
+        "before": {
+          "exact": true,
+          "output": "버그 목록의 줄 번호와 issue 번호가 다르네.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "버그 목록의 줄 번호와 issue 번호가 다르네.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      },
+      {
+        "input": "수신자를 쓰는 칸에 이메일 주소를 적자.",
+        "gold": "수신자를 쓰는 칸에 이메일 주소를 적자.",
+        "before": {
+          "exact": true,
+          "output": "수신자를 쓰는 칸에 이메일 주소를 적자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        },
+        "after": {
+          "exact": true,
+          "output": "수신자를 쓰는 칸에 이메일 주소를 적자.",
+          "false_changes": 0,
+          "missed_or_wrong": 0
+        }
+      }
+    ]
+  }
+}

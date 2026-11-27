@@ -1,0 +1,467 @@
+{
+  "fresh": {
+    "n": 24,
+    "modes": {
+      "automatic": {
+        "exact": 22,
+        "false_changes": 0,
+        "missed_or_wrong": 2
+      },
+      "keep_pending": {
+        "exact": 18,
+        "false_changes": 0,
+        "missed_or_wrong": 6
+      }
+    },
+    "choices": 5,
+    "correct_candidates": 5,
+    "outputs": [
+      {
+        "input": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+        "gold": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+        "auto": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+        "pending": "회의 초대에는 to랑 cc가 같이 뜨더라.",
+        "choices": []
+      },
+      {
+        "input": "영수증을 잃어버려서 to 영수증을 발급받았어.",
+        "gold": "영수증을 잃어버려서 새 영수증을 발급받았어.",
+        "auto": "영수증을 잃어버려서 새 영수증을 발급받았어.",
+        "pending": "영수증을 잃어버려서 to 영수증을 발급받았어.",
+        "choices": [
+          {
+            "start": 11,
+            "end": 13,
+            "target": "to",
+            "candidate": "새",
+            "changed": true,
+            "score": 0.9882523417472839,
+            "output": "새",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "so chic라는 문구가 티셔츠에 박혀 있어.",
+        "gold": "so chic라는 문구가 티셔츠에 박혀 있어.",
+        "auto": "so chic라는 문구가 티셔츠에 박혀 있어.",
+        "pending": "so chic라는 문구가 티셔츠에 박혀 있어.",
+        "choices": []
+      },
+      {
+        "input": "창가에 둔 건 so 안경집이야.",
+        "gold": "창가에 둔 건 내 안경집이야.",
+        "auto": "창가에 둔 건 내 안경집이야.",
+        "pending": "창가에 둔 건 so 안경집이야.",
+        "choices": [
+          {
+            "start": 8,
+            "end": 10,
+            "target": "so",
+            "candidate": "내",
+            "changed": true,
+            "score": 0.9978134632110596,
+            "output": "내",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "go 모듈 경로에 대문자가 들어가도 돼?",
+        "gold": "go 모듈 경로에 대문자가 들어가도 돼?",
+        "auto": "go 모듈 경로에 대문자가 들어가도 돼?",
+        "pending": "go 모듈 경로에 대문자가 들어가도 돼?",
+        "choices": []
+      },
+      {
+        "input": "약속 장소 예약 좀 go 주겠어?",
+        "gold": "약속 장소 예약 좀 해 주겠어?",
+        "auto": "약속 장소 예약 좀 해 주겠어?",
+        "pending": "약속 장소 예약 좀 go 주겠어?",
+        "choices": [
+          {
+            "start": 11,
+            "end": 13,
+            "target": "go",
+            "candidate": "해",
+            "changed": true,
+            "score": 0.9999927282333374,
+            "output": "해",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "구독 화면에서 pro까지 골라야 해?",
+        "gold": "구독 화면에서 pro까지 골라야 해?",
+        "auto": "구독 화면에서 pro까지 골라야 해?",
+        "pending": "구독 화면에서 pro까지 골라야 해?",
+        "choices": []
+      },
+      {
+        "input": "공지에서 날짜 옆 vy가 깨져 보여.",
+        "gold": "공지에서 날짜 옆 표가 깨져 보여.",
+        "auto": "공지에서 날짜 옆 vy가 깨져 보여.",
+        "pending": "공지에서 날짜 옆 vy가 깨져 보여.",
+        "choices": [
+          {
+            "start": 10,
+            "end": 12,
+            "target": "vy",
+            "candidate": "표",
+            "changed": false,
+            "score": 0.08300212770700455,
+            "output": "vy",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "통계 과제는 R로 풀고 PDF로 보내자.",
+        "gold": "통계 과제는 R로 풀고 PDF로 보내자.",
+        "auto": "통계 과제는 R로 풀고 PDF로 보내자.",
+        "pending": "통계 과제는 R로 풀고 PDF로 보내자.",
+        "choices": []
+      },
+      {
+        "input": "검은 화면에 no signal이라고 떠.",
+        "gold": "검은 화면에 no signal이라고 떠.",
+        "auto": "검은 화면에 no signal이라고 떠.",
+        "pending": "검은 화면에 no signal이라고 떠.",
+        "choices": []
+      },
+      {
+        "input": "강의실 번호하고 qjsgh 두 개 다 적어 놨어.",
+        "gold": "강의실 번호하고 번호 두 개 다 적어 놨어.",
+        "auto": "강의실 번호하고 번호 두 개 다 적어 놨어.",
+        "pending": "강의실 번호하고 번호 두 개 다 적어 놨어.",
+        "choices": []
+      },
+      {
+        "input": "아까 말한 gks 팀만 결승에 올라갔대.",
+        "gold": "아까 말한 한 팀만 결승에 올라갔대.",
+        "auto": "아까 말한 한 팀만 결승에 올라갔대.",
+        "pending": "아까 말한 한 팀만 결승에 올라갔대.",
+        "choices": []
+      },
+      {
+        "input": "신발 끈 색상은 off white가 좋아.",
+        "gold": "신발 끈 색상은 off white가 좋아.",
+        "auto": "신발 끈 색상은 off white가 좋아.",
+        "pending": "신발 끈 색상은 off white가 좋아.",
+        "choices": []
+      },
+      {
+        "input": "노트에 오늘 qodns 부분을 다시 정리했어.",
+        "gold": "노트에 오늘 배운 부분을 다시 정리했어.",
+        "auto": "노트에 오늘 배운 부분을 다시 정리했어.",
+        "pending": "노트에 오늘 배운 부분을 다시 정리했어.",
+        "choices": []
+      },
+      {
+        "input": "오늘은 slow 버전으로 들어 보자.",
+        "gold": "오늘은 slow 버전으로 들어 보자.",
+        "auto": "오늘은 slow 버전으로 들어 보자.",
+        "pending": "오늘은 slow 버전으로 들어 보자.",
+        "choices": []
+      },
+      {
+        "input": "그쪽 문에 dksso 표지판이 있대.",
+        "gold": "그쪽 문에 안내 표지판이 있대.",
+        "auto": "그쪽 문에 안내 표지판이 있대.",
+        "pending": "그쪽 문에 안내 표지판이 있대.",
+        "choices": []
+      },
+      {
+        "input": "env.json 옆의 이름만 qkRnj 줘.",
+        "gold": "env.json 옆의 이름만 바꿔 줘.",
+        "auto": "env.json 옆의 이름만 바꿔 줘.",
+        "pending": "env.json 옆의 이름만 바꿔 줘.",
+        "choices": []
+      },
+      {
+        "input": "서류는 scan해서 조교님께 보냈어.",
+        "gold": "서류는 scan해서 조교님께 보냈어.",
+        "auto": "서류는 scan해서 조교님께 보냈어.",
+        "pending": "서류는 scan해서 조교님께 보냈어.",
+        "choices": []
+      },
+      {
+        "input": "복도 끝 작은 ans을 열어 보면 돼.",
+        "gold": "복도 끝 작은 문을 열어 보면 돼.",
+        "auto": "복도 끝 작은 문을 열어 보면 돼.",
+        "pending": "복도 끝 작은 문을 열어 보면 돼.",
+        "choices": []
+      },
+      {
+        "input": "이건 do it yourself 키트래.",
+        "gold": "이건 do it yourself 키트래.",
+        "auto": "이건 do it yourself 키트래.",
+        "pending": "이건 do it yourself 키트래.",
+        "choices": []
+      },
+      {
+        "input": "카드 뒷면 so 서명을 확인해 줘.",
+        "gold": "카드 뒷면 내 서명을 확인해 줘.",
+        "auto": "카드 뒷면 so 서명을 확인해 줘.",
+        "pending": "카드 뒷면 so 서명을 확인해 줘.",
+        "choices": []
+      },
+      {
+        "input": "to go라고 쓰인 컵에 담아 줬어.",
+        "gold": "to go라고 쓰인 컵에 담아 줬어.",
+        "auto": "to go라고 쓰인 컵에 담아 줬어.",
+        "pending": "to go라고 쓰인 컵에 담아 줬어.",
+        "choices": []
+      },
+      {
+        "input": "여기 to 잉크로 채운 펜이 있어.",
+        "gold": "여기 새 잉크로 채운 펜이 있어.",
+        "auto": "여기 새 잉크로 채운 펜이 있어.",
+        "pending": "여기 to 잉크로 채운 펜이 있어.",
+        "choices": [
+          {
+            "start": 3,
+            "end": 5,
+            "target": "to",
+            "candidate": "새",
+            "changed": true,
+            "score": 0.9992020726203918,
+            "output": "새",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+        "gold": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+        "auto": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+        "pending": "게임 설명에 나오는 so far는 어디까지란 뜻이야?",
+        "choices": []
+      }
+    ]
+  },
+  "pilot": {
+    "n": 20,
+    "modes": {
+      "automatic": {
+        "exact": 16,
+        "false_changes": 2,
+        "missed_or_wrong": 2
+      },
+      "keep_pending": {
+        "exact": 16,
+        "false_changes": 0,
+        "missed_or_wrong": 4
+      }
+    },
+    "choices": 5,
+    "correct_candidates": 3,
+    "outputs": [
+      {
+        "input": "예문에서 so 뒤에 형용사가 오는 이유가 뭐야?",
+        "gold": "예문에서 so 뒤에 형용사가 오는 이유가 뭐야?",
+        "auto": "예문에서 내 뒤에 형용사가 오는 이유가 뭐야?",
+        "pending": "예문에서 so 뒤에 형용사가 오는 이유가 뭐야?",
+        "choices": [
+          {
+            "start": 5,
+            "end": 7,
+            "target": "so",
+            "candidate": "내",
+            "changed": true,
+            "score": 0.9762128591537476,
+            "output": "내",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "우산 두 개 중에 파란 게 so 거야.",
+        "gold": "우산 두 개 중에 파란 게 내 거야.",
+        "auto": "우산 두 개 중에 파란 게 내 거야.",
+        "pending": "우산 두 개 중에 파란 게 so 거야.",
+        "choices": [
+          {
+            "start": 15,
+            "end": 17,
+            "target": "so",
+            "candidate": "내",
+            "changed": true,
+            "score": 0.9999759197235107,
+            "output": "내",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "메일 양식의 to 칸에는 조교님 주소를 넣으면 돼.",
+        "gold": "메일 양식의 to 칸에는 조교님 주소를 넣으면 돼.",
+        "auto": "메일 양식의 새 칸에는 조교님 주소를 넣으면 돼.",
+        "pending": "메일 양식의 to 칸에는 조교님 주소를 넣으면 돼.",
+        "choices": [
+          {
+            "start": 7,
+            "end": 9,
+            "target": "to",
+            "candidate": "새",
+            "changed": true,
+            "score": 0.9934529066085815,
+            "output": "새",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "운동화가 다 닳아서 to 운동화를 샀어.",
+        "gold": "운동화가 다 닳아서 새 운동화를 샀어.",
+        "auto": "운동화가 다 닳아서 새 운동화를 샀어.",
+        "pending": "운동화가 다 닳아서 to 운동화를 샀어.",
+        "choices": [
+          {
+            "start": 11,
+            "end": 13,
+            "target": "to",
+            "candidate": "새",
+            "changed": true,
+            "score": 0.9999176263809204,
+            "output": "새",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+        "gold": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+        "auto": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+        "pending": "PR 올리기 전에 CI 통과했는지 봐 줘.",
+        "choices": []
+      },
+      {
+        "input": "생일 케이크에 초 gks 개만 꽂아 줘.",
+        "gold": "생일 케이크에 초 한 개만 꽂아 줘.",
+        "auto": "생일 케이크에 초 한 개만 꽂아 줘.",
+        "pending": "생일 케이크에 초 한 개만 꽂아 줘.",
+        "choices": []
+      },
+      {
+        "input": "README에는 설치 방법만 적어 뒀어.",
+        "gold": "README에는 설치 방법만 적어 뒀어.",
+        "auto": "README에는 설치 방법만 적어 뒀어.",
+        "pending": "README에는 설치 방법만 적어 뒀어.",
+        "choices": []
+      },
+      {
+        "input": "이번 주말엔 brunch라도 같이 먹자.",
+        "gold": "이번 주말엔 brunch라도 같이 먹자.",
+        "auto": "이번 주말엔 brunch라도 같이 먹자.",
+        "pending": "이번 주말엔 brunch라도 같이 먹자.",
+        "choices": []
+      },
+      {
+        "input": "발표 자료에서 vy를 두 번째 장으로 옮겨 줘.",
+        "gold": "발표 자료에서 표를 두 번째 장으로 옮겨 줘.",
+        "auto": "발표 자료에서 vy를 두 번째 장으로 옮겨 줘.",
+        "pending": "발표 자료에서 vy를 두 번째 장으로 옮겨 줘.",
+        "choices": [
+          {
+            "start": 8,
+            "end": 10,
+            "target": "vy",
+            "candidate": "표",
+            "changed": false,
+            "score": 0.2857906222343445,
+            "output": "vy",
+            "review": true
+          }
+        ]
+      },
+      {
+        "input": "냉장고에 있는 dndb를 먼저 마셔.",
+        "gold": "냉장고에 있는 우유를 먼저 마셔.",
+        "auto": "냉장고에 있는 우유를 먼저 마셔.",
+        "pending": "냉장고에 있는 우유를 먼저 마셔.",
+        "choices": []
+      },
+      {
+        "input": "GitHub에 올리기 전에 설명을 tnwjd해 줘.",
+        "gold": "GitHub에 올리기 전에 설명을 수정해 줘.",
+        "auto": "GitHub에 올리기 전에 설명을 수정해 줘.",
+        "pending": "GitHub에 올리기 전에 설명을 수정해 줘.",
+        "choices": []
+      },
+      {
+        "input": "Zoom으로 만날 거면 tlrks을 먼저 정하자.",
+        "gold": "Zoom으로 만날 거면 시간을 먼저 정하자.",
+        "auto": "Zoom으로 만날 거면 시간을 먼저 정하자.",
+        "pending": "Zoom으로 만날 거면 시간을 먼저 정하자.",
+        "choices": []
+      },
+      {
+        "input": "ghldml 끝나면 회의록을 rhddb해 줘.",
+        "gold": "회의 끝나면 회의록을 공유해 줘.",
+        "auto": "회의 끝나면 회의록을 공유해 줘.",
+        "pending": "회의 끝나면 회의록을 공유해 줘.",
+        "choices": []
+      },
+      {
+        "input": "오늘 wjsur 먹고 tkscor 갈래?",
+        "gold": "오늘 저녁 먹고 산책 갈래?",
+        "auto": "오늘 저녁 먹고 산책 갈래?",
+        "pending": "오늘 저녁 먹고 산책 갈래?",
+        "choices": []
+      },
+      {
+        "input": "config.json 열어서 값을 qusrud해 줘.",
+        "gold": "config.json 열어서 값을 변경해 줘.",
+        "auto": "config.json 열어서 값을 변경해 줘.",
+        "pending": "config.json 열어서 값을 변경해 줘.",
+        "choices": []
+      },
+      {
+        "input": "example.com에서 예약한 뒤에 answk 보내 줘.",
+        "gold": "example.com에서 예약한 뒤에 문자 보내 줘.",
+        "auto": "example.com에서 예약한 뒤에 문자 보내 줘.",
+        "pending": "example.com에서 예약한 뒤에 문자 보내 줘.",
+        "choices": []
+      },
+      {
+        "input": "시연 영상 편집한 거 보니까 완전 eoqkr인데?",
+        "gold": "시연 영상 편집한 거 보니까 완전 대박인데?",
+        "auto": "시연 영상 편집한 거 보니까 완전 대박인데?",
+        "pending": "시연 영상 편집한 거 보니까 완전 대박인데?",
+        "choices": []
+      },
+      {
+        "input": "아까 그 장면은 진짜 fprpsem였어.",
+        "gold": "아까 그 장면은 진짜 레전드였어.",
+        "auto": "아까 그 장면은 진짜 레겐드였어.",
+        "pending": "아까 그 장면은 진짜 레겐드였어.",
+        "choices": []
+      },
+      {
+        "input": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+        "gold": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+        "auto": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+        "pending": "실험 조건은 표로 정리했고 결과는 내일 발표해.",
+        "choices": []
+      },
+      {
+        "input": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+        "gold": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+        "auto": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+        "pending": "오늘 playlist 진짜 좋다 ㅋㅋ 한 번 더 틀어 줘!",
+        "choices": []
+      }
+    ]
+  },
+  "benchmark": {
+    "device": "arm64",
+    "cpu_threads": 2,
+    "load_seconds": 0.20048137500998564,
+    "timing": "process already imported; cleared feature caches; 24 inputs repeated 3 times, user interaction excluded",
+    "median_ms": 7.362979507888667,
+    "p95_ms": 10.611125006107613,
+    "n": 72
+  }
+}
